@@ -1,0 +1,9 @@
+
+@inproceedings{Szymanik:2013kq,
+	Author = {Jakub Szymanik and Marcin Zajenkowski},
+	Booktitle = {Proceedings of the 19th Amsterdam Colloquium},
+	Editor = {M. Aloni, M. Franke, F. Roelofsen},
+	Pages = {219-225},
+	Title = {Monotonicity has only a relative effect on the complexity of quantifier verification},
+	Year = {2013}}
+}

@@ -1,0 +1,11 @@
+@incollection{Szymanik:2013bi,
+	Address = {Heidelberg},
+	Author = {Jakub Szymanik},
+	Booktitle = {Proceedings of the Fourth International Workshop on Logic, Rationality and Interaction, Lecture Notes in Computer Science},
+	Editor = {D. Grossi, O. Roy, H. Huang},
+	Pages = {352-356},
+	Publisher = {Springer},
+	Title = {Backward Induction is {PTIME}-complete},
+	Volume = {8196},
+	Year = {2013}
+}

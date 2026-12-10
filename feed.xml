@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Jakub Szymanik</title>
+	<atom:link href="https://jakubszymanik.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://jakubszymanik.com</link>
+	<description>Computation, Language &#38; Thought Lab </description>
+	<lastBuildDate>Tue, 24 Nov 2026 14:26:26 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://jakubszymanik.com/wp-content/uploads/2017/09/cropped-utonal-32x32.jpg</url>
+	<title>Jakub Szymanik</title>
+	<link>https://jakubszymanik.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Interview on Polish national radio: why is there no word for &#8220;not all&#8221;?</title>
+		<link>https://jakubszymanik.com/interview-on-polish-national-radio-why-is-there-no-word-for-not-all/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 14:21:49 +0000</pubDate>
+				<category><![CDATA[Outreach]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=744</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="625" src="https://jakubszymanik.com/wp-content/uploads/2026/11/preview-500x625.webp" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://jakubszymanik.com/wp-content/uploads/2026/11/preview-500x625.webp 500w, https://jakubszymanik.com/wp-content/uploads/2026/11/preview-240x300.webp 240w, https://jakubszymanik.com/wp-content/uploads/2026/11/preview-819x1024.webp 819w, https://jakubszymanik.com/wp-content/uploads/2026/11/preview-768x960.webp 768w, https://jakubszymanik.com/wp-content/uploads/2026/11/preview.webp 980w" sizes="(max-width: 500px) 100vw, 500px" /></div>I was a guest on Homo Science, Aleksandra and Piotr Stanisławski&#8217;s popular-science show on Radio TOK FM. We started from my recent piece for Academia, the Polish Academy of Sciences &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="625" src="https://jakubszymanik.com/wp-content/uploads/2026/11/preview-500x625.webp" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" srcset="https://jakubszymanik.com/wp-content/uploads/2026/11/preview-500x625.webp 500w, https://jakubszymanik.com/wp-content/uploads/2026/11/preview-240x300.webp 240w, https://jakubszymanik.com/wp-content/uploads/2026/11/preview-819x1024.webp 819w, https://jakubszymanik.com/wp-content/uploads/2026/11/preview-768x960.webp 768w, https://jakubszymanik.com/wp-content/uploads/2026/11/preview.webp 980w" sizes="(max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">I was a guest on <em>Homo Science</em>, Aleksandra and Piotr Stanisławski&#8217;s popular-science show on Radio TOK FM. We started from my recent piece for <em>Academia</em>, the Polish Academy of Sciences portal: why does no language have a single word for &#8220;not all&#8221;? From there, we moved on to what language models can and cannot tell us about how humans learn language and logic. Can a model that learned from human text think beyond our concepts? And do models &#8220;think&#8221; the way we do? My answer: the interesting question is not <em>whether</em> they think, but <em>how</em>.</p>
+
+
+
+<p class="wp-block-paragraph">The interview is in Polish and available to TOK FM Premium subscribers: <a href="https://audycje.tokfm.pl/podcast/201035,Dlaczego-niektore-slowa-nie-istnieja">Dlaczego niektóre słowa nie istnieją?</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Po polsku:</em> Rozmowa w audycji Homo Science w Radiu TOK FM o tym, dlaczego żaden język nie ma słowa „niewszystkie” i czego mogą nas o tym nauczyć modele językowe.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Can Neural Network Models Learn Logic? — MOST 2026, Warsaw</title>
+		<link>https://jakubszymanik.com/can-neural-network-models-learn-logic-most-2026-warsaw/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Mon, 09 Nov 2026 11:18:33 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=737</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="333" src="https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-500x333.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" srcset="https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-500x333.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-300x200.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-1024x683.jpg 1024w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-768x512.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-1536x1024.jpg 1536w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-2048x1366.jpg 2048w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-1000x667.jpg 1000w" sizes="(max-width: 500px) 100vw, 500px" /></div>30 November 2026, 11:15–12:00 CET · IPI PAN, Jana Kazimierza 5, Warsaw, and online I’ll be speaking at AI without Borders, the second day of the MOST 2026 mini-conference organized &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="333" src="https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-500x333.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-500x333.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-300x200.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-1024x683.jpg 1024w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-768x512.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-1536x1024.jpg 1536w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-2048x1366.jpg 2048w, https://jakubszymanik.com/wp-content/uploads/2026/11/IPI-PAN-scaled-1-1000x667.jpg 1000w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">30 November 2026, 11:15–12:00 CET · IPI PAN, Jana Kazimierza 5, Warsaw, and online</p>
+
+
+
+<p class="wp-block-paragraph">I’ll be speaking at <strong>AI without Borders</strong>, the second day of the MOST 2026 mini-conference organized by the Linguistic Engineering Group at the Institute of Computer Science, Polish Academy of Sciences. The day brings together Polish AI researchers working around the world.</p>
+
+
+
+<p class="wp-block-paragraph">Large language models now produce reasoning that looks like proof, but have they learned the rules of inference or just the patterns that usually come with them? In joint work with Manuel Vargas Guzmán and Maciej Malicki, we use syllogistic logic as a controlled testbed and ask models which premises are needed to derive a conclusion. This separates two abilities usually lumped together as “compositional generalization”: extending a learned pattern to longer inferences, and recovering the underlying rules to apply them to simpler cases. Models are much better at the first than the second. I’ll also show that task-specific training substantially helps smaller models, and that even imperfect neural reasoners make useful assistants to a symbolic prover.</p>
+
+
+
+<p class="wp-block-paragraph">The event is hybrid and free to attend. Program and registration: <a href="https://most-pan-2026.github.io/">most-pan-2026.github.io</a></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>PhD Defense in Edinburgh</title>
+		<link>https://jakubszymanik.com/phd-defense-in-edinburgh/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Tue, 03 Nov 2026 09:29:46 +0000</pubDate>
+				<category><![CDATA[Research]]></category>
+		<category><![CDATA[Teaching]]></category>
+		<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=734</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="667" src="https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-500x667.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-500x667.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-225x300.jpg 225w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-768x1024.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-1152x1536.jpg 1152w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-1536x2048.jpg 1536w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-1000x1333.jpg 1000w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-scaled.jpg 1920w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>On 30 October 2026, I had the pleasure of serving as external examiner for the PhD defense of Ponrawee Prasertsom at the Center for Language Evolution, University of Edinburgh. The &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="667" src="https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-500x667.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-500x667.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-225x300.jpg 225w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-768x1024.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-1152x1536.jpg 1152w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-1536x2048.jpg 1536w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-1000x1333.jpg 1000w, https://jakubszymanik.com/wp-content/uploads/2026/11/IMG_0035-scaled.jpg 1920w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">On 30 October 2026, I had the pleasure of serving as external examiner for the PhD defense of <a href="https://ponraw.ee/">Ponrawee Prasertsom </a>at the <a href="https://cle.ppls.ed.ac.uk/">Center for Language Evolution</a>, University of Edinburgh. The thesis, “Explaining Constrained Variation of Linguistic Forms and Meanings: Experimental and Computational Approaches,” was supervised by <a href="https://jennifer-culbertson.github.io/">Jennifer Culbertson</a> and <a href="https://kennysmithed.github.io/">Kenny Smith</a>. It asks why some kinds of linguistic systems are common, and others never occur, and uses behavioral experiments and computational modeling to answer it. It shows that a preference to categorize by animacy rather than color can be explained by general principles of categorization. It also shows that recursive numeral systems are shaped by a pressure for regularity and generalisability, and it tests what the Rational Speech Act model predicts about how a word’s cost shapes the lexicon. It was a genuinely enjoyable and stimulating discussion, and a pleasure to examine together with <a href="https://www.simonkirby.net/">Simon Kirby</a>. Congratulations, Dr Prasertsom!</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Call for Bids to Host ESSLLI 2028 — expressions of interest by 1 November 2026</title>
+		<link>https://jakubszymanik.com/call-for-bids-to-host-esslli-2028-expressions-of-interest-by-1-november-2026/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Thu, 01 Oct 2026 13:09:39 +0000</pubDate>
+				<category><![CDATA[Outreach]]></category>
+		<category><![CDATA[Teaching]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=714</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="400" height="400" src="https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400.jpg 400w, https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400-300x300.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400-150x150.jpg 150w, https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400-230x230.jpg 230w" sizes="auto, (max-width: 400px) 100vw, 400px" /></div>The Association for Logic, Language and Information (FoLLI) and the ESSLLI Standing Committee invite bids to host the 39th European Summer School in Logic, Language and Information (ESSLLI 2028), a &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="400" height="400" src="https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400.jpg 400w, https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400-300x300.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400-150x150.jpg 150w, https://jakubszymanik.com/wp-content/uploads/2026/10/sG6bmkTK_400x400-230x230.jpg 230w" sizes="auto, (max-width: 400px) 100vw, 400px" /></div>
+<p class="wp-block-paragraph">The Association for Logic, Language and Information (FoLLI) and the ESSLLI Standing Committee invite bids to host the 39th European Summer School in Logic, Language and Information (ESSLLI 2028), a two-week school held in July/August 2028.<br><br>As a first step, we ask for a short, non-binding expression of interest by 1 November 2026. A brief email is enough, naming the proposed site, the likely organizing team, and tentative dates. Send it to Jakub Szymanik (<a href="mailto:jakub.szymanik@gmail.com" target="_blank" rel="noopener">jakub.szymanik@gmail.com</a>).<br><br>Important dates:<br>1 November 2026: expressions of interest;<br>1 December 2026: preliminary proposals due;<br>15 January 2027: Standing Committee feedback;<br>28 February 2027: final proposals due;<br>March 2027: site selected at the ESSLLI Standing Committee meeting;<br>July/August 2028: 39th ESSLLI.<br><br>Selection procedure<br>Based on the preliminary proposals, promising bidders will be asked for additional information for the final selection. The ESSLLI Standing Committee, in consultation with the FoLLI Management Board, selects the site, the organizing committee (OC) and the program committee (PC), and supervises the subsequent organization. The OC handles all practical matters. The PC selects the scientific program. The Standing Committee supports organizers throughout. Detailed OC and PC guides are available on request, and we are happy to share recent successful proposals and to discuss a draft at any stage.<br><br>Preliminary proposals<br>A preliminary proposal should identify a target site, dates, and an organizing team with a chair responsible for the overall organization. It should include at least:<br><br>Location: accessibility, school venue, accommodation and facilities;<br>Proposed dates and organizing team;<br>Endorsement by the hosting organization;<br>The local Language, Logic and Computation community;<br>Meeting and accommodation venues; audiovisual equipment;<br>Catering and reception facilities; social program opportunities;<br>Budget estimates.<br><br>Please note that ESSLLI schools are financially self-supporting and rely mainly on participant fees and sponsorship. The OC guide gives details, and we are happy to advise.<br><br>Assessment criteria (unordered):<br>Experience of the organizing team, including involvement in previous ESSLLIs;<br>Local endorsement;<br>Appropriateness of the proposed dates;<br>Accessibility and attractiveness of the site;<br>Adequacy of campus facilities for the anticipated number of participants;<br>Accommodation and food services in a range of price categories, close to the venue;<br>Adequacy of budget projections;<br>Geographical balance with respect to the last decade: Tartu (2027), Prague (2026), Bochum (2025), Leuven (2024), Ljubljana (2023), Galway (2022), virtual (2021), Riga (2019), Sofia (2018).<br><br>About ESSLLI<br>ESSLLI has run annually since 1989 under the auspices of FoLLI. It focuses on the interfaces between linguistics, logic, and computation. Each edition offers about 50 foundational, introductory, and advanced courses, plus workshops, and attracts around 400 participants from around the world.<br><br>The program also includes public evening lectures, among them the Dick Oehrle Memorial Lecture, supported by the Oehrle endowment with the LSA and FoLLI. The program also includes a student-run Student Session with proceedings published by Springer, and the presentation of FoLLI&#8217;s E.W. Beth Dissertation Prize.<br><br>More information: <a href="https://2027.esslli.eu/" target="_blank" rel="noopener">https://2027.esslli.eu/</a> · <a href="https://folli.info/esslli.shtml" target="_blank" rel="noopener">https://folli.info/esslli.shtml</a></p>
+
+
+
+<p class="wp-block-paragraph">Jakub Szymanik<br>Chair, ESSLLI Standing Committee</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Keynotes at SPE 13 &#038; OntoBRIX</title>
+		<link>https://jakubszymanik.com/keynotes-at-spe-13-ontobrix/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Wed, 05 Aug 2026 10:04:53 +0000</pubDate>
+				<category><![CDATA[Outreach]]></category>
+		<category><![CDATA[Research]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=701</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="274" src="https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-500x274.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-500x274.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-300x164.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-1024x561.jpg 1024w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-768x421.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-1536x842.jpg 1536w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-2048x1122.jpg 2048w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-1000x548.jpg 1000w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>I delivered a keynote at Semantics and Philosophy in Europe 13 (SPE 13), held jointly with OntoBRIX at PTH Brixen College in Bressanone (8–10 June 2026). In my talk, &#8220;The &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="274" src="https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-500x274.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-500x274.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-300x164.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-1024x561.jpg 1024w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-768x421.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-1536x842.jpg 1536w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-2048x1122.jpg 2048w, https://jakubszymanik.com/wp-content/uploads/2026/08/PTH_zukunvt_23_15-1000x548.jpg 1000w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">I delivered a keynote at Semantics and Philosophy in Europe 13 (SPE 13), held jointly with OntoBRIX at PTH Brixen College in Bressanone (8–10 June 2026). In my talk, &#8220;The Cognitive Ontology of Logic: How Learnability Shapes the Universal Lexicon of Quantifiers,&#8221; I argued that learnability pressures shape which quantifier meanings recur across the world&#8217;s languages — connecting the CoLT Lab&#8217;s work on semantic universals to the workshop&#8217;s theme of ontology and semantics across linguistics, computer science, and philosophy.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Workshop on Universals in Göttingen</title>
+		<link>https://jakubszymanik.com/workshop-on-universals-in-goettingen/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Mon, 16 Mar 2026 20:48:38 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=677</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="183" src="https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-500x183.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-500x183.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-300x110.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-1024x376.jpg 1024w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-768x282.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-1536x564.jpg 1536w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-2048x751.jpg 2048w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-1000x367.jpg 1000w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>In April 2026, I had the pleasure of presenting our work at the kick-off workshop of the ERC &#8220;Unpacking Paradigmatic Gaps&#8221; project in Göttingen. The workshop had an amazing program &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="183" src="https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-500x183.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-500x183.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-300x110.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-1024x376.jpg 1024w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-768x282.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-1536x564.jpg 1536w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-2048x751.jpg 2048w, https://jakubszymanik.com/wp-content/uploads/2026/03/Goe_Sternwarte_pano-1000x367.jpg 1000w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">In April 2026, I had the pleasure of presenting our work at the kick-off workshop of the ERC &#8220;Unpacking Paradigmatic Gaps&#8221; project in Göttingen. The workshop had an amazing program focused on theoretical, experimental, and typological perspectives on language universals. I had the pleasure of presenting our recently published paper, &#8220;<a href="https://doi.org/10.1016/j.cognition.2026.106523">Adult learning of a novel quantifier tracks semantic universals</a>&#8220;.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Compositionality &#038; Reasoning — Workshop in Warsaw</title>
+		<link>https://jakubszymanik.com/compositionality-reasoning-workshop-in-warsaw/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Fri, 17 Oct 2025 10:26:59 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=649</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="333" src="https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-500x333.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-500x333.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-300x200.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-768x512.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-1000x666.jpg 1000w, https://jakubszymanik.com/wp-content/uploads/2025/10/workshop.jpg 1024w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>On January 8, 2026, I’m co-organizing the one-day workshop “Compositionality and Reasoning in AI and Cognitive Science” in Warsaw. We’ll gather researchers to discuss compositionality, structured representations, and the integration &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="333" src="https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-500x333.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-500x333.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-300x200.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-768x512.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2025/10/workshop-1000x666.jpg 1000w, https://jakubszymanik.com/wp-content/uploads/2025/10/workshop.jpg 1024w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">On <strong>January 8, 2026</strong>, I’m co-organizing the one-day workshop <strong>“Compositionality and Reasoning in AI and Cognitive Science”</strong> in <strong>Warsaw</strong>. We’ll gather researchers to discuss compositionality, structured representations, and the integration of neural and symbolic reasoning. <strong>Invited speakers </strong>will include<strong>:</strong> Dieuwke Hupkes (Meta AI Research) and Ian Pratt-Hartmann (University of Manchester). <strong>Venue details coming soon.</strong> More info and updates: <a href="https://manuel-vg.github.io/compositionality-workshop-2026/">https://manuel-vg.github.io/compositionality-workshop-2026/</a> (<a href="https://manuel-vg.github.io/compositionality-workshop-2026/">manuel-vg.github.io</a>)</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Call for Proposals to Host the 38th ESSLLI, 2027</title>
+		<link>https://jakubszymanik.com/call-for-proposals-to-host-the-38th-esslli-2027/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Tue, 16 Sep 2025 15:16:55 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=630</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="500" src="https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-500x500.png" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-500x500.png 500w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-300x300.png 300w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-150x150.png 150w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-768x768.png 768w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-1000x1000.png 1000w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-460x460.png 460w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-230x230.png 230w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli.png 1024w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>The Association for Logic, Language, and Computation (FoLLI) and the ESSLLI Standing Committee invite proposals to host the 38th European Summer School in Logic, Language, and Information (ESSLLI), to be &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="500" src="https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-500x500.png" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-500x500.png 500w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-300x300.png 300w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-150x150.png 150w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-768x768.png 768w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-1000x1000.png 1000w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-460x460.png 460w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli-230x230.png 230w, https://jakubszymanik.com/wp-content/uploads/2025/09/esslli.png 1024w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">The Association for Logic, Language, and Computation (FoLLI) and the ESSLLI Standing Committee invite proposals to host the 38th European Summer School in Logic, Language, and Information (ESSLLI), to be held in the summer of 2027.</p>
+
+
+
+<p class="wp-block-paragraph">= Association for Logic, Language and Information (FoLLI) =</p>
+
+
+
+<p class="wp-block-paragraph">The European Summer School in Logic, Language, and Information (ESSLLI) is organized under the auspices of the Association for Logic, Language and Information (FoLLI). FoLLI was founded in 1991 to advance the practice of research and education on the interfaces between Logic, Linguistics, Computer Science, Cognitive Science, and related disciplines.</p>
+
+
+
+<p class="wp-block-paragraph">= The ESSLLI Summer School =</p>
+
+
+
+<p class="wp-block-paragraph">ESSLLI is a two-week-long annual summer school that has run since 1989. The main focus of the ESSLLI program is the interface between linguistics, logic, and computation. Courses cover various topics within the combined areas of interest: Language and Computation, Language and Logic, and Logic and Computation.</p>
+
+
+
+<p class="wp-block-paragraph">The school hosts approximately 50 courses at foundational, introductory, and advanced levels, attracting around 300 participants each year worldwide. Workshops are also organized, providing opportunities for in-depth discussion of issues at the forefront of research and a series of invited lectures.</p>
+
+
+
+<p class="wp-block-paragraph">In addition to the main program, the summer school also offers four evening lectures per week open to the public and delivered by distinguished ESSLLI community members. Since 2018, one of the evening lectures is the Dick Oehrle Memorial Lecture which honors the work and the spirit of Dick Oehrle and encourages the kind of intellectual environment he valued and that ESSLLI has embodied. The Dick Oehrle endowment, in collaboration with LSA and FoLLI, financially supports it.</p>
+
+
+
+<p class="wp-block-paragraph">An essential part of each ESSLLI is the Student Session, which is entirely organized by the students themselves and allows students to receive expert feedback on their work, present their work to the ESSLLI audience, have their paper published in a Springer volume, and compete for the best student paper/poster award.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">ESSLLI is also where the annual E.W. Beth Prize is announced and presented. Since 2002, FoLLI has awarded the annual E.W. Beth Dissertation Prize to outstanding Ph.D. dissertations in Logic, Language, and Information, with financial support from the E.W. Beth Foundation.</p>
+
+
+
+<p class="wp-block-paragraph">Detailed information about the ESSLLI organization can be found in the ESSLLI organizing and program committee guides. The guides can be obtained from&nbsp; Roman Kuznets (kuznets@cs.cas.cz), Secretary of the ESSLLI Standing Committee.</p>
+
+
+
+<p class="wp-block-paragraph">= Submission Procedure =</p>
+
+
+
+<p class="wp-block-paragraph">At this time, we seek preliminary proposals from prospective bidders. Based on evaluating the draft proposals, promising bidders will be asked to provide additional information for the final selection procedure. The ESSLLI Standing Committee (SC), in consultation with the Management Board of FoLLI, will finally select the site, the organizing committee (OC), and&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">the program committee (PC), and supervise the subsequent organization.</p>
+
+
+
+<p class="wp-block-paragraph">= Preliminary Proposals =</p>
+
+
+
+<p class="wp-block-paragraph">Preliminary proposals should identify a target site, date, and organizing team with a chair responsible for the overall organization. The organization committee is responsible for all matters concerning the practical organization.</p>
+
+
+
+<p class="wp-block-paragraph">Preliminary proposals should at least include information on:</p>
+
+
+
+<p class="wp-block-paragraph">• Location (accessibility; school venue; accommodation and facilities)</p>
+
+
+
+<p class="wp-block-paragraph">• Proposed dates and organizing team</p>
+
+
+
+<p class="wp-block-paragraph">• Endorsement by hosting organization</p>
+
+
+
+<p class="wp-block-paragraph">• Local Language, Logic, and Computation community</p>
+
+
+
+<p class="wp-block-paragraph">• Meeting and accommodation venues; audiovisual equipment</p>
+
+
+
+<p class="wp-block-paragraph">• Catering and reception facilities; social program opportunities</p>
+
+
+
+<p class="wp-block-paragraph">• Budget estimates (Please note that ESSLLI schools are financially self-supported schools. They mainly rely on the participant fees and sponsorships. For more details, see the OC guide and/or contact us.)</p>
+
+
+
+<p class="wp-block-paragraph">= Proposal Assessment =</p>
+
+
+
+<p class="wp-block-paragraph">Proposals will be evaluated according to the following criteria (unordered):</p>
+
+
+
+<p class="wp-block-paragraph">• Experience of the organizing team, involvement in previous ESSLLIs</p>
+
+
+
+<p class="wp-block-paragraph">• Local endorsement</p>
+
+
+
+<p class="wp-block-paragraph">• Appropriateness of proposed dates</p>
+
+
+
+<p class="wp-block-paragraph">• Accessibility and attractiveness of the proposed site</p>
+
+
+
+<p class="wp-block-paragraph">• Adequacy of campus facilities for the anticipated number of registrants</p>
+
+
+
+<p class="wp-block-paragraph">• Adequacy of residence accommodations and food services in an appropriate range of price categories and close to the conference facilities</p>
+
+
+
+<p class="wp-block-paragraph">• Adequacy of budget projections</p>
+
+
+
+<p class="wp-block-paragraph">• Geographical and national balance concerning meetings in the decade before 2027: Prague (2026), Bochum (2025), Leuven (2024), Ljubljana (2023), Galway (2022), Virtual (2021), Riga (2019), Sofia (2018), Toulouse (2017), Bolzano (2016)</p>
+
+
+
+<p class="wp-block-paragraph">= Important Dates =</p>
+
+
+
+<p class="wp-block-paragraph">September 15, 2025, call for bids posted</p>
+
+
+
+<p class="wp-block-paragraph">October 15, 2025, expression of interest</p>
+
+
+
+<p class="wp-block-paragraph">November 15, 2025, preliminary proposals due</p>
+
+
+
+<p class="wp-block-paragraph">December 15, 2025, SC provides feedback</p>
+
+
+
+<p class="wp-block-paragraph">January 31, 2026, final proposals due</p>
+
+
+
+<p class="wp-block-paragraph">February 2026, bid selected at ESSLLI SC meeting</p>
+
+
+
+<p class="wp-block-paragraph">August 2026, OC and PC progress report</p>
+
+
+
+<p class="wp-block-paragraph">August, 2027, 38th ESSLLI</p>
+
+
+
+<p class="wp-block-paragraph">Information about FoLLI can be found at: http://www.folli.org/&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Information about ESSLLI can be found at: https://www.esslli.eu&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">If you want to consult the ESSLLI guidelines for recent successful proposals or have any other queries about drafting your proposal, please contact&nbsp; Roman Kuznets (kuznets@cs.cas.cz) or Jakub Szymanik (jakub.szymanik@gmail.com).&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Preliminary proposals should be sent to Roman Kuznets (kuznets@cs.cas.cz) or Jakub Szymanik (jakub.szymanik@gmail.com).</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>XPrag.it keynote</title>
+		<link>https://jakubszymanik.com/xprag-it-keynote/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Mon, 23 Sep 2024 12:16:04 +0000</pubDate>
+				<category><![CDATA[Outreach]]></category>
+		<category><![CDATA[Research]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=614</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="333" src="https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-500x333.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-500x333.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-300x200.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-768x512.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-1000x666.jpg 1000w, https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1.jpg 1024w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>In September, I am honored to deliver a keynote lecture at the XPrag.it conference in Lido. This conference serves as a prominent platform for the Italian experimental pragmatics community, covering &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="333" src="https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-500x333.jpg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-500x333.jpg 500w, https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-300x200.jpg 300w, https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-768x512.jpg 768w, https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1-1000x666.jpg 1000w, https://jakubszymanik.com/wp-content/uploads/2024/09/vecteezy_aerial-view-of-the-lido-de-venezia-island-in-venice-italy__225-1-1024x682-1.jpg 1024w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">In September, I am honored to deliver a keynote lecture at the <a href="https://sites.google.com/view/xpragit2024/xprag-it-2024?authuser=0">XPrag.it</a> conference in Lido. This conference serves as a prominent platform for the Italian experimental pragmatics community, covering areas such as neuropragmatics, developmental pragmatics, clinical pragmatics, and pragmatics in multimodal communication, as well as formal and computational approaches to pragmatics. During the conference, I will be presenting our ongoing research, which is funded by <a href="https://erc.europa.eu/homepage">ERC</a>, <a href="https://www.nwo.nl/">NWO</a>, <a href="https://www.dcc.ru.nl/languageininteraction/research-organization/">LiI</a>, and <a href="https://abc.uva.nl/">ABC</a>, focusing on individual differences in the interpretation of function terms, such as quantifiers.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Moving to CIMeC</title>
+		<link>https://jakubszymanik.com/moving-to-cimec/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Fri, 09 Sep 2022 09:51:10 +0000</pubDate>
+				<category><![CDATA[Research]]></category>
+		<category><![CDATA[Teaching]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=534</guid>
+
+					<description><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="263" src="https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-500x263.jpeg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-500x263.jpeg 500w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-300x158.jpeg 300w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-1024x538.jpeg 1024w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-768x403.jpeg 768w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-1000x525.jpeg 1000w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1.jpeg 1200w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>Starting September 1, I am a principal investigator in the Center for Mind/Brain Sciences and an associate professor at the Computer Science Department at the University of Trento. I&#8217;m very &#8230;]]></description>
+										<content:encoded><![CDATA[<div style="margin:0 0 10px 0;text-align:center;"><img width="500" height="263" src="https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-500x263.jpeg" class="attachment-tru-rss-post size-tru-rss-post wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-500x263.jpeg 500w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-300x158.jpeg 300w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-1024x538.jpeg 1024w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-768x403.jpeg 768w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1-1000x525.jpeg 1000w, https://jakubszymanik.com/wp-content/uploads/2022/09/trentino-alto-adige_1.jpeg 1200w" sizes="auto, (max-width: 500px) 100vw, 500px" /></div>
+<p class="wp-block-paragraph">Starting September 1, I am a principal investigator in the <a href="https://www.cimec.unitn.it/">Center for Mind/Brain Sciences</a> and an associate professor at the <a href="https://www.disi.unitn.it/">Computer Science Department</a> at the <a href="https://www.unitn.it/en">University of Trento</a>. I&#8217;m very excited to join this vivid community of cognitive science researchers. At the same time, I&#8217;m very grateful for all those years spent in the I<a href="https://www.illc.uva.nl/">nstitute for Logic, Language, and Computation</a> at the <a href="https://www.uva.nl/">University of Amsterdam</a>. Let the new chapter begin!  </p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

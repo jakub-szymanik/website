@@ -1,0 +1,22 @@
+@inproceedings{Szymanik2011TARK,
+  author    = {Nina Gierasimczuk and
+               Jakub Szymanik},
+  title     = {A note on a generalization of the Muddy Children puzzle},
+  booktitle = {TARK},
+  year      = {2011},
+  pages     = {257-264},
+  ee        = {http://doi.acm.org/10.1145/2000378.2000409},
+  crossref  = {DBLP:conf/tark/2011},
+  bibsource = {DBLP, http://dblp.uni-trier.de}
+}
+@proceedings{DBLP:conf/tark/2011,
+  editor    = {Krzysztof R. Apt},
+  title     = {Proceedings of the 13th Conference on Theoretical Aspects
+               of Rationality and Knowledge (TARK-2011), Groningen, The
+               Netherlands, July 12-14, 2011},
+  booktitle = {TARK},
+  publisher = {ACM},
+  year      = {2011},
+  isbn      = {978-1-4503-0707-9},
+  bibsource = {DBLP, http://dblp.uni-trier.de}
+}

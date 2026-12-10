@@ -1,0 +1,11 @@
+
+@inproceedings{Szymanik2011CompSem,
+	Address = {Oxford},
+	Author = {Bott, Oliver and Schlotterbeck, Fabian and Szymanik, Jakub},
+	Booktitle = {Proceedings of the International Conference on Computational Semantics 9},
+	Editor = {Bos, J. and Pulman, S.},
+	Pages = {75--84},
+	Publisher = {SIGSEM},
+	Title = {Interpreting Tractable versus Intractable Reciprocal Sentences},
+	Year = {2011},
+	Url = {http://www.let.rug.nl/bos/pubs/BosPulman2011.pdf}}

@@ -1,0 +1,27 @@
+@inproceedings{Szymanik2009MoL,
+  author    = {Jakub Szymanik},
+  title     = {Almost All Complex Quantifiers Are Simple},
+  booktitle = {MOL},
+  year      = {2009},
+  pages     = {272-280},
+  ee        = {http://dx.doi.org/10.1007/978-3-642-14322-9_21},
+  crossref  = {DBLP:conf/mol/2009},
+  bibsource = {DBLP, http://dblp.uni-trier.de}
+}
+@proceedings{DBLP:conf/mol/2009,
+  editor    = {Christian Ebert and
+               Gerhard J{\"a}ger and
+               Jens Michaelis},
+  title     = {The Mathematics of Language, 10th and 11th Biennial Conference,
+               MOL 10, Los Angeles, CA, USA, July 28-30, 2007, and MOL
+               11, Bielefeld, Germany, August 20-21, 2009, Revised Selected
+               Papers},
+  booktitle = {MOL},
+  publisher = {Springer},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {6149},
+  year      = {2010},
+  isbn      = {978-3-642-14321-2},
+  ee        = {http://dx.doi.org/10.1007/978-3-642-14322-9},
+  bibsource = {DBLP, http://dblp.uni-trier.de}
+}

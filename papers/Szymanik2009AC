@@ -1,0 +1,28 @@
+@inproceedings{Szymanik2009AC,
+  author    = {Jakub Szymanik and
+               Marcin Zajenkowski},
+  title     = {Quantifiers and Working Memory},
+  booktitle = {Amsterdam Colloquium on Logic, Language and Meaning},
+  year      = {2009},
+  pages     = {456-464},
+  ee        = {http://dx.doi.org/10.1007/978-3-642-14287-1_46},
+  crossref  = {DBLP:conf/amsterdam/2009},
+  bibsource = {DBLP, http://dblp.uni-trier.de}
+}
+@proceedings{DBLP:conf/amsterdam/2009,
+  editor    = {Maria Aloni and
+               Harald Bastiaanse and
+               Tikitu de Jager and
+               Katrin Schulz},
+  title     = {Logic, Language and Meaning - 17th Amsterdam Colloquium,
+               Amsterdam, The Netherlands, December 16-18, 2009, Revised
+               Selected Papers},
+  booktitle = {Amsterdam Colloquium on Logic, Language and Meaning},
+  publisher = {Springer},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {6042},
+  year      = {2010},
+  isbn      = {978-3-642-14286-4},
+  ee        = {http://dx.doi.org/10.1007/978-3-642-14287-1},
+  bibsource = {DBLP, http://dblp.uni-trier.de}
+}

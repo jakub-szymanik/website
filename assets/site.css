@@ -1,0 +1,4 @@
+/* Local adjustments on top of the original theme */
+/* Keep all seven menu items on one line */
+.nav-primary .menu { display:flex; justify-content:center; flex-wrap:wrap; }
+.nav-primary .menu > li > a { margin:-1px 6px 0 6px !important; }

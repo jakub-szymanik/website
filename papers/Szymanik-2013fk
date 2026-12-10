@@ -1,0 +1,8 @@
+@inproceedings{Szymanik:2013fk,
+	Address = {Ottawa: Carleton University},
+	Author = {Jakub Szymanik and Shane Steinert-Threlkeld and Marcin Zajenkowski and Thomas Icard},
+	Booktitle = {Proceedings of the 12th International Conference on Cognitive Modeling},
+	Editor = {R. West and T. Stewart},
+	Title = {Automata and Complexity in Multiple-Quantifier Sentence Verification},
+	Year = {2013}}
+}

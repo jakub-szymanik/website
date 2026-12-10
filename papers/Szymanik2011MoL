@@ -1,0 +1,29 @@
+@inproceedings{Szymanik2011MoL,
+  author    = {Nina Gierasimczuk and
+               Jakub Szymanik},
+  DOI = {10.1007/978-3-642-23211-4_5}
+  title     = {Invariance Properties of Quantifiers and Multiagent Information
+               Exchange},
+  booktitle = {MOL},
+  year      = {2011},
+  pages     = {72-89},
+  ee        = {http://dx.doi.org/10.1007/978-3-642-23211-4_5},
+  crossref  = {DBLP:conf/mol/2011},
+  bibsource = {DBLP, http://dblp.uni-trier.de}
+}
+@proceedings{DBLP:conf/mol/2011,
+  editor    = {Makoto Kanazawa and
+               Andr{\'a}s Kornai and
+               Marcus Kracht and
+               Hiroyuki Seki},
+  title     = {The Mathematics of Language - 12th Biennial Conference,
+               MOL 12, Nara, Japan, September 6-8, 2011. Proceedings},
+  booktitle = {MOL},
+  publisher = {Springer},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {6878},
+  year      = {2011},
+  isbn      = {978-3-642-23210-7},
+  ee        = {http://dx.doi.org/10.1007/978-3-642-23211-4},
+  bibsource = {DBLP, http://dblp.uni-trier.de}
+}
