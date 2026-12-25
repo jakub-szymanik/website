@@ -28,6 +28,30 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>New Cambridge Element: Toward a Principled Bayesian Workflow in Semantics and Pragmatics</title>
+		<link>https://jakubszymanik.com/toward-a-principled-bayesian-workflow-in-semantics-and-pragmatics/</link>
+		
+		<dc:creator><![CDATA[jakub.szymanik]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Research]]></category>
+		<guid isPermaLink="false">https://jakubszymanik.com/?p=745</guid>
+
+					<description><![CDATA[Our Element Toward a Principled Bayesian Workflow in Semantics and Pragmatics is out in the Cambridge Elements in Semantics series, written with Henrik R. Godmann, Julia M. Haaf, Ingmar Visser, and Alexandra Sarafoglou &#8230;]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Our Element <a href="https://www.cambridge.org/core/elements/abs/toward-a-principled-bayesian-workflow-in-semantics-and-pragmatics/1DFE63D818E685970307A1873C1B8A46"><em>Toward a Principled Bayesian Workflow in Semantics and Pragmatics</em></a> is out in the Cambridge <em>Elements in Semantics</em> series, written with Henrik R. Godmann, Julia M. Haaf, Ingmar Visser, and Alexandra Sarafoglou.</p>
+
+
+
+<p class="wp-block-paragraph">Probabilistic models are now central to semantics and pragmatics. But how do you know that a model does what you think it does, and how do you decide between competing models? The Element answers with two hands-on tutorials in R and Stan. The first walks through five validation steps of the principled Bayesian workflow: prior predictive checks, computational faithfulness, model sensitivity, parameter recovery, and posterior predictive checks. The second shows how to compare models with Bayes factors. Both use two models from the Rational Speech Act family (van Tiel et al., 2021) as worked examples.</p>
+
+
+
+<p class="wp-block-paragraph">The Element is <strong>free to read on <a href="https://www.cambridge.org/core/elements/abs/toward-a-principled-bayesian-workflow-in-semantics-and-pragmatics/1DFE63D818E685970307A1873C1B8A46">Cambridge Core</a> until late January 2027</strong>. The print edition follows on 31 January 2027.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	<item>
 		<title>Interview on Polish national radio: why is there no word for &#8220;not all&#8221;?</title>
 		<link>https://jakubszymanik.com/interview-on-polish-national-radio-why-is-there-no-word-for-not-all/</link>
 		
