@@ -67,15 +67,17 @@
 
 
 
-<p class="wp-block-paragraph">I’ll be speaking at <strong>AI without Borders</strong>, the second day of the MOST 2026 mini-conference organized by the Linguistic Engineering Group at the Institute of Computer Science, Polish Academy of Sciences. The day brings together Polish AI researchers working around the world.</p>
+<p class="wp-block-paragraph">I spoke at <strong>AI without Borders</strong>, the second day of the MOST 2026 mini-conference organized by the Linguistic Engineering Group at the Institute of Computer Science, Polish Academy of Sciences. The day brings together Polish AI researchers working around the world.</p>
 
 
 
-<p class="wp-block-paragraph">Large language models now produce reasoning that looks like proof, but have they learned the rules of inference or just the patterns that usually come with them? In joint work with Manuel Vargas Guzmán and Maciej Malicki, we use syllogistic logic as a controlled testbed and ask models which premises are needed to derive a conclusion. This separates two abilities usually lumped together as “compositional generalization”: extending a learned pattern to longer inferences, and recovering the underlying rules to apply them to simpler cases. Models are much better at the first than the second. I’ll also show that task-specific training substantially helps smaller models, and that even imperfect neural reasoners make useful assistants to a symbolic prover.</p>
+<p class="wp-block-paragraph">Large language models now produce reasoning that looks like proof, but have they learned the rules of inference or just the patterns that usually come with them? In joint work with Manuel Vargas Guzmán and Maciej Malicki, we use syllogistic logic as a controlled testbed and ask models which premises are needed to derive a conclusion. This separates two abilities usually lumped together as “compositional generalization”: extending a learned pattern to longer inferences, and recovering the underlying rules to apply them to simpler cases. Models are much better at the first than the second. I also showed that task-specific training substantially helps smaller models, and that even imperfect neural reasoners make useful assistants to a symbolic prover.</p>
 
 
 
-<p class="wp-block-paragraph">The event is hybrid and free to attend. Program and registration: <a href="https://most-pan-2026.github.io/">most-pan-2026.github.io</a></p>
+<figure class="wp-block-embed is-type-video"><div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://www.youtube-nocookie.com/embed/wY5Ntq-a5eY" title="Can Neural Network Models Learn Logic? — Jakub Szymanik, MOST 2026" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></figure>
+
+<p class="wp-block-paragraph"><a href="https://www.youtube.com/watch?v=wY5Ntq-a5eY">Watch the talk on YouTube</a> · <a href="https://most-pan-2026.github.io/slides/szymanik-logic.pdf">Slides (PDF)</a> · Full programme with all recordings: <a href="https://most-pan-2026.github.io/#programme">most-pan-2026.github.io</a></p>
 ]]></content:encoded>
 					
 		
